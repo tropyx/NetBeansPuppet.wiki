@@ -1,3 +1,5 @@
+**New in unreleased version**
+
 Selecting ``Find Usages`` from popup menu on function element in the editor will find all the locations
 in open projects where the given function is called.
 ![where used function](where_used_function.png)
