@@ -6,11 +6,11 @@ to for easier tab navigation. You will always know what `init.pp` you are lookin
 ## Coloring
 
 The content of the Puppet `.pp` files is properly colored. You can customize your coloring in Tools/Options/Editor dialog.
+It includes semantic coloring for functions, resources types, resource parameters and resource metaparameters.
 ![coloring](coloring.png)
 
 ## Highlighting
 
-**New in unreleased version**
 When editor cursor is placed on a variable, all other occurrences of the the variable are highlighted in the document, including those within strings.
 ![highlight](highlight.png)
 
@@ -28,7 +28,8 @@ To reach definition of a variable, hyper click on it's definition. Works both on
 Please note that if you hold `CTRL` or `CMD` without clicking, tooltip reveals possible value as defined in the originating file.
 ![hyperlink variable](hyperlink-variable.png)
 
+## Breadcrumbs
 
-
-
-
+If you enable breadcrumbs in the View/Show breadcrumbs main menu, on caret movement you will get your current structural location
+in the document.
+![breadcrumbs](breadcrumbs.png)

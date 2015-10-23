@@ -1,4 +1,4 @@
-**New in unreleased version**
+# Find usages for class references, variables, functions
 
 Selecting ``Find Usages`` from popup menu on function element in the editor will find all the locations
 in open projects where the given function is called.
