@@ -9,6 +9,10 @@ The content of the Puppet `.pp` files is properly colored. You can customize you
 It includes semantic coloring for functions, resources types, resource parameters and resource metaparameters.
 ![coloring](coloring.png)
 
+## Bracket, Paren, Quote insertion
+On inserting bracket, paren or quote the complimentary closing one is automatically inserted.
+After adding a newline, the caret jumps to a properly indented location.
+
 ## Highlighting
 
 When editor cursor is placed on a variable, all other occurrences of the the variable are highlighted in the document, including those within strings.
